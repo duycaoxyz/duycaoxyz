@@ -7,6 +7,12 @@ AI and Forward Deployed Engineer in Melbourne, Australia. I build full-stack AI 
 
 ![Fleet Architecture](assets/fleet-architecture.svg)
 
+## Engineering Approach
+
+- **Own the substrate, then accelerate on top of it:** I treat frontier coding agents and local models as force multipliers while owning the full stack underneath: server hardware topology (EPYC SP3, 8-channel ECC memory bandwidth, PCIe 4.0 lanes, power delivery, thermals), kernel and quantization trade-offs, DMA paths, and production reliability.
+- **Engineer under real hardware constraints:** Operating bare-metal local inference forces direct engagement with memory hierarchy, KV-cache footprint, prefill vs decode bottlenecks, and watts per token that cloud-only API wrappers abstract away.
+- **Verify from first principles:** Every agent-assisted change is inspected, profiled against live hardware or latency baselines, and gated by deterministic tools, golden eval suites, and automated QA checks so AI accelerates engineering judgment instead of replacing it.
+
 ## Featured Repositories
 
 | Repository | Focus | Key Proof Points |
